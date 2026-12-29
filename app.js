@@ -412,7 +412,7 @@ function renderForecast() {
     </div>`).join('');
   const percent = clamp(Number(appState.winRate) || 0, 0, 100);
   winRateNumber.value = String(percent);
-  winRate.style.background = `linear-gradient(to right, var(--orange) ${percent}%, #3b413c ${percent}%)`;
+  winRate.style.background = `linear-gradient(to right, var(--purple) ${percent}%, #3b413c ${percent}%)`;
   warDetails.classList.toggle('disabled', !appState.war);
   warToggle.checked = Boolean(appState.war);
   cwlToggle.checked = Boolean(appState.cwl);
